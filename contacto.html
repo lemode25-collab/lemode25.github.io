@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Leannova</title>
+    <meta name="description" content="Ponte en contacto con Leannova para consultas generales o comerciales.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+    <!-- Topbar -->
+    <div class="topbar">
+        <div class="topbar-container">
+            <span class="topbar-item"><i data-feather="map-pin"></i> C/ Innovación 45, Barcelona</span>
+            <span class="topbar-item"><i data-feather="phone"></i> +34 931 22 33 44</span>
+            <span class="topbar-item"><i data-feather="mail"></i> info@leannova.com</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="logo.png" alt="Leannova Logo" class="logo-img">
+                <span class="logo-text">Leannova</span>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="contacto.html" class="active">Contacto</a></li>
+                </ul>
+                <a href="index.html#formulario-incidencia" class="btn btn-accent btn-glow">Enviar Incidencia</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <div class="contact-info-panel">
+                <h2>Hablemos</h2>
+                <p>¿Tienes dudas sobre nuestros servicios o quieres contratar un plan de mantenimiento? Escríbenos y te
+                    responderemos en breve.</p>
+                <div class="contact-method">
+                    <i data-feather="map-pin"></i>
+                    <span>C/ Innovación 45, 08001 Barcelona</span>
+                </div>
+                <div class="contact-method">
+                    <i data-feather="phone"></i>
+                    <span>+34 931 22 33 44</span>
+                </div>
+                <div class="contact-method">
+                    <i data-feather="mail"></i>
+                    <span>info@leannova.com</span>
+                </div>
+            </div>
+            <div class="contact-form-panel glass-panel">
+                <form class="ticket-form"
+                    onsubmit="event.preventDefault(); alert('Mensaje enviado. Nos pondremos en contacto pronto.');">
+                    <div class="input-field">
+                        <label for="c-nombre">Nombre</label>
+                        <input type="text" id="c-nombre" required>
+                    </div>
+                    <div class="input-field">
+                        <label for="c-email">Correo Electrónico</label>
+                        <input type="email" id="c-email" required>
+                    </div>
+                    <div class="input-field">
+                        <label for="c-mensaje">Mensaje</label>
+                        <textarea id="c-mensaje" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-accent btn-glow">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="logo.png" alt="Leannova Logo" class="logo-img">
+                    <span class="logo-text">Leannova</span>
+                </div>
+                <p>Innovación y soporte técnico garantizado.</p>
+            </div>
+            <div class="footer-info">
+                <div class="info-block">
+                    <h4>Horario de Atención</h4>
+                    <p><i data-feather="clock"></i> Lunes a Viernes</p>
+                    <p>09:00 - 18:00</p>
+                </div>
+                <div class="info-block links">
+                    <h4>Legal</h4>
+                    <a href="#privacidad">Política de Privacidad</a>
+                    <a href="#aviso">Aviso Legal</a>
+                </div>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.instagram.com/it.s_leandro_/" aria-label="Instagram" class="social-icon"><i
+                        data-feather="instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Leannova. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>feather.replace();</script>
+</body>
+
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leannova - Mantenimiento Técnico e Innovación</title>
+    <meta name="description"
+        content="Soporte técnico y mantenimiento para equipos informáticos. Registra tu incidencia de forma rápida y sencilla.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Feather Icons for lightweight SVGs -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+    <!-- Topbar -->
+    <div class="topbar">
+        <div class="topbar-container">
+            <span class="topbar-item"><i data-feather="map-pin"></i> C/ Innovación 45, Barcelona</span>
+            <span class="topbar-item"><i data-feather="phone"></i> +34 931 22 33 44</span>
+            <span class="topbar-item"><i data-feather="mail"></i> info@leannova.com</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="logo.png" alt="Leannova Logo" class="logo-img">
+                <span class="logo-text">Leannova</span>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+                <a href="index.html#formulario-incidencia" class="btn btn-accent btn-glow">Enviar Incidencia</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>Soporte técnico <span class="text-accent">inteligente</span> para tu empresa</h1>
+                <p>Resolvemos problemas de hardware y software con rapidez y precisión. Registra tu incidencia y nuestro
+                    equipo de expertos se pondrá a trabajar de inmediato.</p>
+            </div>
+        </section>
+
+        <!-- Incident Form Section -->
+        <section id="formulario-incidencia" class="form-section">
+            <div class="form-wrapper glass-panel">
+                <div class="form-header">
+                    <h2><i data-feather="tool"></i> Portal de Incidencias</h2>
+                    <p>Por favor, detalla el problema para que podamos ofrecerte una solución óptima.</p>
+                </div>
+
+                <form id="ticketForm" class="ticket-form">
+
+                    <!-- Sección A: Cliente -->
+                    <fieldset class="form-group">
+                        <legend><span class="step-badge">A</span> Datos del Cliente</legend>
+                        <div class="grid-3">
+                            <div class="input-field">
+                                <label for="nombre">Nombre completo</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Pérez" required>
+                            </div>
+                            <div class="input-field">
+                                <label for="correo">Correo electrónico</label>
+                                <input type="email" id="correo" name="correo" placeholder="ejemplo@empresa.com"
+                                    required>
+                            </div>
+                            <div class="input-field">
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono" placeholder="+34 600 000 000" required>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Sección B: Equipo -->
+                    <fieldset class="form-group">
+                        <legend><span class="step-badge">B</span> Información del Equipo</legend>
+                        <div class="grid-3">
+                            <div class="input-field">
+                                <label for="marca">Marca y Modelo</label>
+                                <input type="text" id="marca" name="marca" placeholder="Ej. Dell XPS 15" required>
+                            </div>
+                            <div class="input-field">
+                                <label for="so">Sistema Operativo</label>
+                                <div class="select-wrapper">
+                                    <select id="so" name="so" required>
+                                        <option value="" disabled selected>Selecciona una opción</option>
+                                        <option value="windows">Windows</option>
+                                        <option value="linux">Linux</option>
+                                        <option value="macos">macOS</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="input-field">
+                                <label for="tipo_equipo">Tipo de equipo</label>
+                                <div class="select-wrapper">
+                                    <select id="tipo_equipo" name="tipo_equipo" required>
+                                        <option value="" disabled selected>Selecciona una opción</option>
+                                        <option value="sobremesa">Sobremesa</option>
+                                        <option value="portatil">Portátil</option>
+                                        <option value="servidor">Servidor</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Sección C: Componentes -->
+                    <fieldset class="form-group">
+                        <legend><span class="step-badge">C</span> Componentes Afectados (Si se conocen)</legend>
+                        <div class="checkbox-grid">
+                            <label class="checkbox-label"><input type="checkbox" name="componente" value="disco"> <span
+                                    class="custom-checkbox"></span> Disco duro</label>
+                            <label class="checkbox-label"><input type="checkbox" name="componente" value="ram"> <span
+                                    class="custom-checkbox"></span> Memoria RAM</label>
+                            <label class="checkbox-label"><input type="checkbox" name="componente" value="cpu"> <span
+                                    class="custom-checkbox"></span> Procesador (CPU)</label>
+                            <label class="checkbox-label"><input type="checkbox" name="componente" value="fuente"> <span
+                                    class="custom-checkbox"></span> Fuente de alimentación</label>
+                            <label class="checkbox-label"><input type="checkbox" name="componente" value="placa"> <span
+                                    class="custom-checkbox"></span> Placa Base</label>
+                            <label class="checkbox-label"><input type="checkbox" name="componente" value="otros"> <span
+                                    class="custom-checkbox"></span> Otros / No lo sé</label>
+                        </div>
+                    </fieldset>
+
+                    <!-- Sección D: Detalles de avería -->
+                    <fieldset class="form-group">
+                        <legend><span class="step-badge">D</span> Detalles de la Avería</legend>
+                        <div class="grid-1">
+                            <div class="input-field">
+                                <label for="sintomas">Síntomas del problema</label>
+                                <textarea id="sintomas" name="sintomas" rows="3"
+                                    placeholder="Describe brevemente qué ocurre (ej. El equipo no enciende, se apaga solo, etc.)"
+                                    required></textarea>
+                            </div>
+                            <div class="input-field">
+                                <label for="errores">Señales acústicas (beeps) o mensajes de error</label>
+                                <textarea id="errores" name="errores" rows="2"
+                                    placeholder="Si hay algún código de error en pantalla o pitidos al encender, indícalo aquí."></textarea>
+                            </div>
+                            <div class="input-field">
+                                <label for="ultima_accion">Última acción realizada antes del error</label>
+                                <textarea id="ultima_accion" name="ultima_accion" rows="2"
+                                    placeholder="Ej. Actualización de sistema, corte de luz, instalación de software..."></textarea>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Sección E: Prioridad -->
+                    <fieldset class="form-group">
+                        <legend><span class="step-badge">E</span> Prioridad</legend>
+                        <div class="radio-grid">
+                            <label class="radio-label">
+                                <input type="radio" name="prioridad" value="baja" required>
+                                <div class="radio-card">
+                                    <i data-feather="arrow-down-circle" class="priority-icon low"></i>
+                                    <span>Baja</span>
+                                </div>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="prioridad" value="media">
+                                <div class="radio-card">
+                                    <i data-feather="minus-circle" class="priority-icon medium"></i>
+                                    <span>Media</span>
+                                </div>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="prioridad" value="alta">
+                                <div class="radio-card">
+                                    <i data-feather="alert-circle" class="priority-icon high"></i>
+                                    <span>Alta (Crítica)</span>
+                                </div>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <!-- Acciones -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-accent btn-glow btn-large">
+                            <i data-feather="send"></i> Registrar Incidencia
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="logo.png" alt="Leannova Logo" class="logo-img">
+                    <span class="logo-text">Leannova</span>
+                </div>
+                <p>Innovación y soporte técnico garantizado.</p>
+            </div>
+
+            <div class="footer-info">
+                <div class="info-block">
+                    <h4>Horario de Atención</h4>
+                    <p><i data-feather="clock"></i> Lunes a Viernes</p>
+                    <p>09:00 - 18:00</p>
+                </div>
+
+                <div class="info-block links">
+                    <h4>Legal</h4>
+                    <a href="#privacidad">Política de Privacidad</a>
+                    <a href="#aviso">Aviso Legal</a>
+                </div>
+            </div>
+
+            <div class="footer-social">
+                <a href="https://www.instagram.com/it.s_leandro_/" aria-label="Instagram" class="social-icon"><i
+                        data-feather="instagram"></i></a>
+
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Leannova. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
